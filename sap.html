@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .main,.subnav{
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            align-items: center;
+            background-color: crimson;
+        }
+        .part1{
+            height: 100vh;
+            width: 100%;
+            background-color: lightseagreen;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .part2{
+            height: 100vh;
+            width:100%;
+            background-color: gold;
+             display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .part2>div{
+            height: 200px;
+            width: 200px;
+            background-color: blue;
+            
+        }
+    </style>
+</head>
+<body>
+     <nav class="main">
+        <h1>ECOMMERCE</h1>
+        <nav class="subnav">
+            <p>HOME</p>
+            <p>SERVICES</p>
+            <p>ABOUT</p>
+            <p>CONTACT</p>
+        </nav>
+     </nav>
+     <section class="part1">
+        <h1>CSS PROJECT</h1>
+     </section>
+     <section class="part2">
+        <div></div>
+     </section>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./sap.js"></script>
+</body>
+</html>

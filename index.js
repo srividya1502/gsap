@@ -1,0 +1,49 @@
+gsap.from(".nav>h1",{
+  opacity:0,
+  y:40,
+  color:"green",
+  delay:2,
+  duration:3,
+  stagger:1 
+})
+gsap.from(".subnav>*",{
+  opacity:0,
+  x:40,
+  y:30,
+  color:"green",
+  delay:2,
+  duration:3,
+  stagger:0.3 
+})
+gsap.from(".part1>h1",{
+   opacity:0,
+  delay:2,
+  duration:3,
+  stagger:1,
+  scale:0.5
+})
+
+gsap.from(".part2>h1",{
+    opacity:0,
+    rotate:360,
+    scale:0.3,
+    scrollTrigger:".part2>h1"
+})
+gsap.from(".part3>img",{
+    x:600,
+    opacity:0,
+    duration:1,
+    delay:1,
+    scale:0.5,
+    // rotate:360,
+    scrollTrigger:".part3>img"
+})
+
+gsap.from(".part3>p",{
+    x:-600,
+    opacity:0,
+    duration:2,
+    delay:2,
+    scale:0.5,
+    scrollTrigger:".part3>p"
+})

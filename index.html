@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .nav,.subnav{
+           background-color: lightcoral;
+           display: flex;
+           justify-content: space-between;
+           align-items: center;
+           gap: 20px;
+        }
+        .part1{
+            background-color: lightsalmon;
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: green;
+        }
+        .part2{
+            height: 100vh;
+            width: 100%;
+            background-color: lightseagreen;
+             display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .part3{
+            height: 100vh;
+            width: 100%;
+            background-color: gold;
+             display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .part3>img{
+            width: 30%;
+            height: 50vh;
+        }
+        .part3>p{
+            width: 30%;
+            height: 50vh;
+            padding: 80px;
+            color: blue;
+            background-color: crimson;
+        }
+        
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <h1>BRAND</h1>
+        <nav class="subnav">
+            <p>HOME</p>
+            <p>ABOUT</p>
+            <p>SERVICES</p>
+        </nav>
+    </nav>
+    <section class="part1">
+       <h1>Hello ANIMATIONS!!!!</h1>
+    </section>
+    <section class="part2">
+        <h1>GSAP ANIMATIONS</h1>
+    </section>
+    <section class="part3">
+        <p>Macaws are large, colorful, and intelligent New World parrots native to tropical forests of the Americas. Known for their long tails, strong beaks, and vibrant plumage, they are a diverse group of birds that mate for life and live in family groups. While they have a long lifespan, often exceeding 60 years, they face threats from habitat loss and the illegal pet trade, making conservation efforts crucial. </p>
+         <img src="https://img.freepik.com/free-photo/closeup-scarlet-macaw-from-side-view-scarlet-macaw-closeup-head_488145-3540.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./index.js"></script>
+</body>
+</html>
